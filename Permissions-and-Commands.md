@@ -1,4 +1,4 @@
-## Permissions:
+## Permissions
 - `noblewhitelist.admin`
   - Lets you use all the commands.
 
@@ -6,7 +6,7 @@
   - Permits by pass the whitelist if enabled and their check enabled.
 
 
-## Commands:
+## Commands
 
 **Base command:** /nwl
 
