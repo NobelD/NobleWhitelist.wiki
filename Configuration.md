@@ -1,5 +1,3 @@
-# Configuration
-
 ## Whitelist
 - **Enabled:**  `true or false`
   - If the whitelist is active or not.
