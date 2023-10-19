@@ -3,7 +3,7 @@
   - Lets you use all the commands.
 
 - `noblewhitelist.bypass`
-  - Permits by pass the whitelist if enabled and their check enabled.
+  - Permits bypass the whitelist if enabled and their check enabled.
 
 
 ## Commands
