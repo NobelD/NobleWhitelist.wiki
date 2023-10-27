@@ -23,12 +23,12 @@
 ## Incompatibilities
 
 - **Check Invalid Char:** `true or false`
-  - Checks the player name if have an unsupported character ("."), usaully happens when using geyser or floodgate.
+  - Checks the player name if have an unsupported character ".", usually happens when using geyser and floodgate.
 
-- **To use** "."
+- **To use** `"."`
   - The characters to change.
 
-- **To change** "spl$"
+- **To change** `"spl$"`
   - The characters that will be used on the whitelist file.
 
 ## Messages
