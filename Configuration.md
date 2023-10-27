@@ -20,6 +20,17 @@
   - Will be ignored if only the name or the uuid are registered.
   - _If you have players with premium and offline profiles, make sure you have it well configurated._
 
+## Incompatibilities
+
+- **Check Invalid Char:** `true or false`
+  - Checks the player name if have an unsupported character ("."), usaully happens when using geyser or floodgate.
+
+- **To use** "."
+  - The characters to change.
+
+- **To change** "spl$"
+  - The characters that will be used on the whitelist file.
+
 ## Messages
 > **All messages uses the [MiniMessages Format](https://docs.advntr.dev/minimessage/format.html), some messages can use internal placeholders, such as:**
 > - `<prefix>` The plugin prefix, if disable the prefix then will not show anything.
