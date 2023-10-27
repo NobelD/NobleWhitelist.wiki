@@ -20,15 +20,18 @@
   - Will be ignored if only the name or the uuid are registered.
   - _If you have players with premium and offline profiles, make sure you have it well configurated._
 
+- **Max uuid list** `Integer`
+  - Determines the amount of players with uuid that will be showed when using the list command before shows only names.
+
 ## Incompatibilities
 
 - **Check Invalid Char:** `true or false`
   - Checks the player name if have an unsupported character ".", usually happens when using geyser and floodgate.
 
-- **To use** `"."`
+- **To use** `String` Def: "."
   - The characters to change.
 
-- **To change** `"spl$"`
+- **To change** `String` Def: "spl$"
   - The characters that will be used on the whitelist file.
 
 ## Messages
