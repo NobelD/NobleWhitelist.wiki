@@ -1,6 +1,6 @@
 ## Warning:
 - Some data can be corrupted if using some special characters.
-- This can be resolved putting `-Dfile.encoding=UTF-8` on your .sh/.bat server.
+- This can be resolved putting `-Dfile.encoding=UTF-8` on your .sh/.bat server startup command.
 - Usually all the hosts includes this as default so can be ignored.
 
 ## Whitelist
