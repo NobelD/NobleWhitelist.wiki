@@ -1,8 +1,3 @@
-## Warning:
-- In specific cases some data can be corrupted if using some special characters.
-- This can be resolved putting `-Dfile.encoding=UTF-8` on your .sh/.bat server startup command.
-- Usually, this never happens and all hosts address this problem.
-
 ## Whitelist
 - **Enabled:**  `true or false`
   - If the whitelist is active or not.
