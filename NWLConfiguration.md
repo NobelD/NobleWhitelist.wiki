@@ -10,6 +10,10 @@
   - Optional: The check will be used but not neccesary to join the game.
   - Required: The check will be completly neccesary to join the game.
 
+
+- **Count op as bypass:** `true or false`
+  - If an a player with op should be considered as bypass.
+
 - **Auto Register:** `true or false`
   - When a player joins the game will be automatically registered to the whitelist.
   - If the whitelist is enabled and the player is not whitelisted then will not be auto registered.
@@ -20,20 +24,28 @@
   - Will be ignored if only the name or the uuid are registered.
   - _If you have players with premium and offline profiles, make sure you have it well configurated._
 
-- **Max uuid list** `Integer`
-  - Determines the amount of players with uuid that will be showed when using the list command before shows only names.
+## Storage
 
-## Incompatibilities
+- **Storage type:**
+  - Determines the storage type to be used, is avilable yaml, json, sqlite and mysql.
 
-- **Check Invalid Char:** `true or false`
-  - Checks the player name if have an unsupported character ".", usually happens when using geyser and floodgate.
+- **Host:**
+  - The url or ip where the database is hosted.
 
-- **To use** `String` Def: "."
-  - The characters to change.
+- **Port:**
+  - The port of the host for the database.
 
-- **To change** `String` Def: "spl$"
-  - The characters that will be used on the whitelist file.
+- **Database:**
+  - Name of the database.
 
+- **User:**
+  - Username from the credentials to access the database.
+
+- **Password:**
+  - Password from the credentials to access the database.
+
+- **Close if failed:**
+  - The server will be closed if the whitelist can't connect to the database.
 ## Messages
 > **All messages uses the [MiniMessages Format](https://docs.advntr.dev/minimessage/format.html), some messages can use internal placeholders, such as:**
 > - `<prefix>` The plugin prefix, if disable the prefix then will not show anything.
@@ -57,30 +69,47 @@
   - _Usually this happen when a player with premium profile joins._
 
 ## Version
-- **Notify Update** `true or false`
+- **Notify Update:** `true or false`
   - Disable it if you dont want to be informed when a new update is available.
+
+- **Version:**
+  - Used to manage internal data, don't modify.
 
 ## Default Config
 ```yaml
 whitelist:
   enabled: false
   skip-name-change: false
+  # DISABLED - will not be used when checking.
+  # OPTIONAL - will be an option when checking.
+  # REQUIRED - will be necessary for the player
   checking:
-    name: "optional"
-    uuid: "optional"
-    perm: "disabled"
+    name: OPTIONAL
+    uuid: OPTIONAL
+    perm: DISABLED
   auto-register: false
   enforce-uuid-if-different-name: true
+storage:
+  # mysql - Remote storage that can be used in multiple server.
+  # sqlite - Faster storage for easy management when expecting a lot of players.
+  # yaml - Simple editable storage and easy to use.
+  # json - Faster storage than yaml, a little confusing to read.
+  storage-type: sqlite
+  host: ''
+  port: 3306
+  database: ''
+  user: ''
+  password: ''
+  close-if-failed: false
 messages:
   prefix: "<bold><#17B90C>N<#7FD024>Whitelist</bold> <grey>>"
   use-prefix: true
-  # Placeholders:
   # <player> = Player name
   # <prefix> = Message prefix (if disabled will not be showed)
   not-whitelisted: "<red>You are not whitelisted on this server."
   name-change-console: "<prefix><yellow><name> has joined with another name (probably a premium player)"
   name-change-player: "<green>Successfully validated uuid, welcome back <name>!"
 version:
-  # Notify when there is a new update.
   notify-update: true
+  version: 2
 ```
