@@ -8,3 +8,5 @@
 # Discord Integration:
 
 - [File Configuration](https://github.com/NobelD/NobleWhitelist/wiki/DsConfiguration)
+
+- [Messages](https://github.com/NobelD/NobleWhitelist/wiki/DsMessages)
