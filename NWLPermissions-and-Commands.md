@@ -12,27 +12,57 @@
 
 **Aliases:** noblewl, nwhitelist
 
-- `/nwl add name <name>`
-  - Adds the **name** to the whitelit.
-  - _If a player with that name is online then will be registered the uuid too._
+> **The plugin now uses the [Cloud Framework](https://github.com/Incendo/cloud) for manage the commands.**
+
+- `/nwl add online`
+  - Adds all the players online who are not registered to the whitelist.
 
 - `/nwl add uuid <uuid>`
   - Adds the **uuid** to the whitelist.
   - _If a player with that uuid is online then will be registered the name too._
 
-- `/nwl add allOnline`
-  - Adds all the players online who are not registered to the whitelist.
+- `/nwl add name <name>`
+  - Adds the **name** to the whitelit.
+  - _If a player with that name is online then will be registered the uuid too._
 
-- `/nwl remove name <name>`
-  - Removes the name and uuid of the whitelist using their **name**.
+- `/nwl add full <name> <uuid> <discord>`
+  - Adds a full player data to the whitelist.
+
+- `/nwl remove online`
+  - Removes all the players online from the whitelist.
 
 - `/nwl remove uuid <uuid>`
   - Removes the name and uui of the whitelist using their **uuid**.
 
-- `/nwl list`
-  - Sends you a list of all the players `(name : uuid)`
-  - _If the list is **large** will be sended only the names registered._
-  - _If the list is **so big** then will not show any player, use instead the whitelist file._
+- `/nwl remove name <name>`
+  - Removes the name and uuid of the whitelist using their **name**.
+
+- `/nwl toggle name <name> <boolean>`
+  - Toggles the player if can join or not while still is registered by their **name**.
+
+- `/nwl toggle uuid <uuid> <boolean>`
+  - Toggles the player if can join or not while still is registered by their **uuid**.
+
+- `/nwl toggle discord <id> <boolean>`
+  - Toggles the player if can join or not while still is registered by their **discord id**. 
+
+- `/nwl find uuid <uuid>`
+  - Finds an inform the data from a player using their **uuid**.
+
+- `/nwl find name <name>`
+  - Finds an inform the data from a player using their **name**.
+
+- `/nwl find discord <id>`
+  - Finds an inform the data from a player using their **discord id**.
+
+- `/nwl list [page]`
+  - Sends you a list of 10 players acording the page.
+
+- `/nwl list clear`
+  - Clears the whitelist, requires confirmation.
+
+- `/nwl confirm`
+  - Used to confirm an important action.
 
 - `/nwl on`
   - **Enables** the whitelist.
@@ -44,5 +74,5 @@
   - **Reloads** all the data.
   - All data is **changed dynamically**, its not necessary unless the whitelist file is modified.
 
-- `/nwl forceclear`
-  - **Clears** all the players from the whitelist and the whitelist file.
+- `/nwl status`
+  - Give you some data and info about the whitelist.
