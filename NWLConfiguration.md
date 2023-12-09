@@ -44,7 +44,7 @@
 - **Password:**
   - Password from the credentials to access the database.
 
-- **Close if failed:**
+- **Close if failed:** `true or false`
   - The server will be closed if the whitelist can't connect to the database.
 ## Messages
 > **All messages uses the [MiniMessages Format](https://docs.advntr.dev/minimessage/format.html), some messages can use internal placeholders, such as:**
@@ -57,14 +57,14 @@
 - **Use Prefix:** `true or false`
   - Disable it if you dont want to show the prefix.
 
-- **Not Whitelisted**
+- **Not Whitelisted:**
   - This message will be showed to the player who tries to join and is not whitelisted.
 
-- **Name Change Console**
+- **Name Change Console:**
   - This message will be logged in the console if an player with the same uuid as a registred player joins with other name.
   - _Usually this happen when a player with premium profile joins._
 
-- **Name Change User**
+- **Name Change User:**
   - This message will be sended to the player who has the same uuid as a registered player but with a differente name.
   - _Usually this happen when a player with premium profile joins._
 
