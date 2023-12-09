@@ -1,8 +1,8 @@
 # Whitelist Plugin:
- - [File Configuration](https://github.com/NobelD/NobleWhitelist/wiki/Configuration)
+ - [File Configuration](https://github.com/NobelD/NobleWhitelist/wiki/NWLConfiguration)
 
-- [Permissions and Commands](https://github.com/NobelD/NobleWhitelist/wiki/Permissions-and-Commands)
+- [Permissions and Commands](https://github.com/NobelD/NobleWhitelist/wiki/NWLPermissions-and-Commands)
 
-- [Placeholders](https://github.com/NobelD/NobleWhitelist/wiki/Placeholders)
+- [Placeholders](https://github.com/NobelD/NobleWhitelist/wiki/NWLPlaceholders)
 
 # Discord Integration:
