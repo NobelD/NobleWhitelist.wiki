@@ -1,4 +1,20 @@
-## Placeholders
+## Placeholders:
+- **<player-optional>**
+  - Replaces with all the player data available.
+
+- **<name>**
+  - Replaces with the player name.
+
+- **<uuid>**
+  - Replaces with the player uuid.
+
+- **<user>**
+  - Replaces with the discord id.
+
+- **<toggle>**
+  - Replaces if the player can join or not.
+
+## Placeholders Replacement
 - **Optional None:**
   - Message to be replaced if <player-optional> don't has data.
 
