@@ -6,6 +6,7 @@
 - [Placeholders](https://github.com/NobelD/NobleWhitelist/wiki/NWLPlaceholders)
 
 # Discord Integration:
+- [Creating your bot](https://github.com/NobelD/NobleWhitelist/wiki/DsCreatingBot)
 
 - [File Configuration](https://github.com/NobelD/NobleWhitelist/wiki/DsConfiguration)
 
