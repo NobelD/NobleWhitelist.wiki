@@ -1,40 +1,40 @@
 ## Placeholders:
-- **<player-optional>**
+- **`<player-optional>`**
   - Replaces with all the player data available.
 
-- **<name>**
+- **`<name>`**
   - Replaces with the player name.
 
-- **<uuid>**
+- **`<uuid>`**
   - Replaces with the player uuid.
 
-- **<user>**
+- **`<user>`**
   - Replaces with the discord id.
 
-- **<toggle>**
+- **`<toggle>`**
   - Replaces if the player can join or not.
 
 ## Placeholders Replacement
 - **Optional None:**
-  - Message to be replaced if <player-optional> don't has data.
+  - Message to be replaced if `<player-optional>` don't has data.
 
 - **Optional Name:**
-  - Message to be replaced from <player-optional> if the player has name.
+  - Message to be replaced from `<player-optional>` if the player has name.
 
 - **Optional UUID:**
-  - Message to be replaced from <player-optional> if the player has uuid.
+  - Message to be replaced from `<player-optional>` if the player has uuid.
 
 - **Optional ID:**
-  - Message to be replaced from <player-optional> if the player has a discord account linked.
+  - Message to be replaced from `<player-optional>` if the player has a discord account linked.
 
 - **Player Data:**
-  - Message to be replaced from <player-data>.
+  - Message to be replaced from `<player-data>`.
 
 - **Toggled True:**
-  - Message to be replaced if <toggle> is true.
+  - Message to be replaced if `<toggle>` is true.
 
 - **Toggled False:**
-  - Message to be replaced if <toggle> is false.
+  - Message to be replaced if `<toggle>` is false.
 
 ## Messages:
 - **Discord:**
