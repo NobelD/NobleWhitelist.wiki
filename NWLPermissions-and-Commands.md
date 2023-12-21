@@ -1,6 +1,36 @@
 ## Permissions
 - `noblewhitelist.admin`
-  - Lets you use all the commands.
+  - Let you use all the commands.
+
+- `noblewhitelist.admin.*`
+  - Grants all the commands permissions.
+
+- `noblewhitelist.admin.confirm`
+  - Used to confirm an important command.
+
+- `noblewhitelist.admin.add`
+  - Permits you add players to the whitelist.
+
+- `noblewhitelist.admin.remove`
+  - Permits you remove players from the whitelist.
+
+- `noblewhitelist.admin.toggle`
+  - Permits you toggle the join status of the players.
+
+- `noblewhitelist.admin.list`
+  - Permits you to get a list of the players whitelisted.
+
+- `noblewhitelist.admin.list.clear`
+  - Permits you to clear the whitelist.
+
+- `noblewhitelist.admin.status`
+  - Permits you to get the plugin status.
+
+- `noblewhitelist.admin.find`
+  - Permits you to find the whitelist data from a player.
+
+- `noblewhitelist.admin.reload`
+  - Permits you to reload some of the plugin data.
 
 - `noblewhitelist.bypass`
   - Permits bypass the whitelist if enabled and their check enabled.
