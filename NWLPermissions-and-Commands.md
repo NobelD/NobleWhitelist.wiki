@@ -101,8 +101,8 @@
   - **Disables** the whitelist.
 
 - `/nwl reload`
-  - **Reloads** all the data.
-  - All data is **changed dynamically**, its not necessary unless the whitelist file is modified.
+  - **Reloads** some of the whitelist data (on yaml and json storage reloads changes).
+  - All data is **changed dynamically**, its not necessary at all.
 
 - `/nwl status`
   - Give you some data and info about the whitelist.
