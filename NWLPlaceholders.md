@@ -28,3 +28,12 @@
 
 - `NWhistelist_can_pass`
   - The same as optional join, but applying their respective checking (disabled, optional or required)
+
+- `NWhistelist_has_discord`
+  - **Yes** if the player has a discord user linked, otherwise **no**
+
+- `NWhistelist_discord_id`
+  - Returns the user's discord id if is linked, else returns **none**
+
+- `NWhistelist_is_denied`
+  - **Yes** if the player is whitelisted but can not join, otherwise **no**
