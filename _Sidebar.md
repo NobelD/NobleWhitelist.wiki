@@ -13,4 +13,4 @@
 - [Messages](https://github.com/NobelD/NobleWhitelist/wiki/DsMessages)
 
 # API:
-- [Plugin api](https://github.com/NobelD/NobleWhitelist/wiki/API)
+- [Plugin API](https://github.com/NobelD/NobleWhitelist/wiki/API)
