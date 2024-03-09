@@ -1,6 +1,6 @@
 ## Permissions
 - `noblewhitelist.admin`
-  - Let you use all the commands.
+  - The base permission to use commands.
 
 - `noblewhitelist.admin.*`
   - Grants all the commands permissions.
@@ -9,31 +9,34 @@
   - Used to confirm an important command.
 
 - `noblewhitelist.admin.add`
-  - Permits you add players to the whitelist.
+  - Allows you add players to the whitelist.
 
 - `noblewhitelist.admin.remove`
-  - Permits you remove players from the whitelist.
+  - Allows you remove players from the whitelist.
 
 - `noblewhitelist.admin.toggle`
-  - Permits you toggle the join status of the players.
+  - Allows you toggle the join status of the players.
 
 - `noblewhitelist.admin.list`
-  - Permits you to get a list of the players whitelisted.
+  - Allows you to get a list of the players whitelisted.
 
 - `noblewhitelist.admin.list.clear`
-  - Permits you to clear the whitelist.
+  - Allows you to clear the whitelist.
 
 - `noblewhitelist.admin.status`
-  - Permits you to get the plugin status.
+  - Allows you to get the plugin status.
 
 - `noblewhitelist.admin.find`
-  - Permits you to find the whitelist data from a player.
+  - Allows you to find the whitelist data from a player.
 
 - `noblewhitelist.admin.reload`
-  - Permits you to reload some of the plugin data.
+  - Allows you to reload some of the plugin data.
 
 - `noblewhitelist.bypass`
-  - Permits bypass the whitelist if enabled and their check enabled.
+  - Allows you to bypass the whitelist if is enabled and their respective check enabled, ignores minimum bypass.
+
+- `noblewhitelist.bypass.<number>`
+  - Allows you to bypass the whitelist if is enabled, their respective check enabled and the minimum bypass number is same or less.
 
 
 ## Commands
@@ -85,10 +88,22 @@
 - `/nwl find discord <id>`
   - Finds an inform the data from a player using their **discord id**.
 
+- `/nwl checking status`
+  - Send you the actual values of the join checking.
+
+- `/nwl checking set <type> <option>`
+  - Change the value of a join checking.
+
+- `/nwl perm status`
+  - Send you the actual status of the permission bypass.
+
+- `/nwl perm set <minimum>`
+  - Set the minimum bypass permission join number.
+
 - `/nwl list [page]`
   - Sends you a list of 10 players acording the page.
 
-- `/nwl list clear`
+- `/nwl clearlist`
   - Clears the whitelist, requires confirmation.
 
 - `/nwl confirm`
