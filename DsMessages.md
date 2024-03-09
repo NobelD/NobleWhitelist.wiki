@@ -2,6 +2,31 @@
 - **`<player_optional>`**
   - Replaces with all the player data available.
 
+- **`<player_data>`**
+
+- **`<account_entry>`**
+
+- **`<list_entry>`**
+
+- **`<page>`**
+  - Replaces with the list page.
+
+- **`<only_op>`**
+  - Replaces with status replacement.
+
+- **`<perm_min>`**
+  - Replaces with the minimum bypass of the server or a status disabled.
+
+- **`<checking_name>`**
+
+- **`<checking_uuid>`**
+
+- **`<checking_perm>`**
+
+- **`<type>`**
+
+- **`<option>`**
+
 - **`<name>`**
   - Replaces with the player name.
 
