@@ -5,7 +5,7 @@
 - **Server ID:**
   - The server id where the bot will be used.
 
-- **Channel:**
+## **Channel:**
   - All the channels which will be used for the bot.
   - The channel's id can be changed without reloading.
   - But if you add or remove channels you will need to restart the bot.
@@ -15,7 +15,16 @@
   - Makes the admin commands only be visible for discord users which has the server management permission.
   - Even if disabled the users cannot execute these commands without the necessary permissions.
 
+- **Give role on register:**
+  - Gives the whitelist and sub whitelisted roles to the user when registered.
+
+- **Remove role on unregister:**
+  - Removes the whitelist and sub whitelisted roles for the user when unregistered.
+
 ## Role:
+- **Enable everyone role:**
+  - You can add everyone as a role for the commands so everyone can use it without a role.
+
 - **User:**
   - Role's id for the simple user.
 
@@ -24,6 +33,12 @@
 
 - **Admin:**
   - Role's id for the admin users.
+
+- **Whitelisted:**
+  - The main role to be given to the user, also is used to check if the player has the whitelist role.
+
+- **Sub whitelisted:**
+  - Extra roles to be added with the whitelisted role.
 
 ## Announce Channel:
 - **Start:**
@@ -66,7 +81,10 @@ channel:
   staff: 0000000000000000000
 special:
   admin-only-server-manage: true
+  give-role-on-register: false
+  remove-role-on-unregister: false
 role:
+  enable-everyone-role: false
   user:
     - 0000000000000000000
     - 0000000000000000000
@@ -74,6 +92,9 @@ role:
     - 0000000000000000000
   admin:
     - 0000000000000000000
+    - 0000000000000000000
+  whitelisted: 0000000000000000000
+  sub-whitelisted:
     - 0000000000000000000
 announce-channel:
   start: none
@@ -102,7 +123,7 @@ command:
       - staff
   basic-link-self:
     role:
-      -admin
+      - admin
     channel:
       - staff
   basic-self-accounts:
@@ -132,6 +153,36 @@ command:
     channel:
       - staff
   admin-off:
+    role:
+      - staff
+      - admin
+    channel:
+      - staff
+  admin-perm-status:
+    role:
+      - staff
+      - admin
+    channel:
+      - staff
+  admin-perm-set:
+    role:
+      - staff
+      - admin
+    channel:
+      - staff
+  admin-checking-status:
+    role:
+      - staff
+      - admin
+    channel:
+      - staff
+  admin-checking-set:
+    role:
+      - staff
+      - admin
+    channel:
+      - staff
+  admin-list:
     role:
       - staff
       - admin
