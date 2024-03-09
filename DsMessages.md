@@ -1,5 +1,5 @@
 ## Placeholders:
-- **`<player-optional>`**
+- **`<player_optional>`**
   - Replaces with all the player data available.
 
 - **`<name>`**
@@ -8,37 +8,58 @@
 - **`<uuid>`**
   - Replaces with the player uuid.
 
-- **`<user>`**
+- **`<user_id>`**
   - Replaces with the discord id.
 
 - **`<toggle>`**
   - Replaces if the player can join or not.
 
 ## Placeholders Replacement
-- **Optional None:**
-  - Message to be replaced if `<player-optional>` don't has data.
+- **Optional None:** `<player_optional>`
+  - Message to be used if don't has any data.
 
-- **Optional Name:**
-  - Message to be replaced from `<player-optional>` if the player has name.
+- **Optional Name:** `<player_optional>`
+  - Message to be used if the player has a name present.
 
-- **Optional UUID:**
-  - Message to be replaced from `<player-optional>` if the player has uuid.
+- **Optional UUID:** `<player_optional>`
+  - Message to be used if the player has a uuid present.
 
-- **Optional ID:**
-  - Message to be replaced from `<player-optional>` if the player has a discord account linked.
+- **Optional ID:** `<player_optional>`
+  - Message to be used if the player has a discord account linked.
 
-- **Player Data:**
-  - Message to be replaced from `<player-data>`.
+- **Player Data:** `<player_data>`
+  - Message to be used as a extra placeholder.
 
-- **Toggled True:**
-  - Message to be replaced if `<toggle>` is true.
+- **Account Entry:** `<account_entry>`
+  - Replaces each entry of a list with this value.
 
-- **Toggled False:**
-  - Message to be replaced if `<toggle>` is false.
+- **List Entry:** `<list_entry>`
+  - Replaces each entry of a list with this value.
+
+- **Toggled True:** `<toggle>`
+  - Message to be used if is true.
+
+- **Toggled False:** `<toggle>`
+  - Message to be used if is false.
+
+- **Status Enabled:** 
+  - Mesagge to be used if some status message is enabled.
+
+- **Status Disabled:** 
+  - Mesagge to be used if some status message is disabled.
+
+- **Checking Disabled:** 
+  - Mesagge to be used if the specified checking is disabled.
+
+- **Checking Optional:** 
+  - Mesagge to be used if the specified checking is optional.
+
+- **Checking Required:** 
+  - Mesagge to be used if the specified checking is required.
 
 ## Messages:
 - **Discord:**
-  - Messages from Announce Channel in config
+  - Messages from Announce Channel in config.
 
 - **Error:**
   - Messages if there is an error on the commands.
