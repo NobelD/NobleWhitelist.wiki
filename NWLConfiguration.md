@@ -13,8 +13,9 @@
 - **Only op as permission:** `true or false`
   - If the join checking will only count op player to permission join.
 
-- **Permission minimum number:**
+- **Permission minimum number:** `number`
   - Defines the minimun allowed permission number to join the server.
+  - If set to -1 disables the number permission (noblewhitelist.bypass still works)
 
 - **Auto Register:** `true or false`
   - When a player joins the game will be automatically registered to the whitelist.
