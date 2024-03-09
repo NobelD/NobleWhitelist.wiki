@@ -9,14 +9,6 @@
 - `NWhistelist_whitelist_active`
   - **yes** if the whitelist is enabled, otherwise return **no**.
 
-- `NWhistelist_join_type` Returns how the player joined the server.
-  - **none -** If the player is not whitelisted.
-  - **bypass -** If only has the bypass permission.
-  - **name -** If only the name is registered.
-  - **uuid -** If only the uuid is registered.
-  - **normal -** If the name and uuid are registered
-  - **all -** If their name, uuid are registered and can bypass.
-
 - `NWhistelist_is_whitelisted`
   - **yes** if the player can join by name or uuid, otherwise **no**.
 
