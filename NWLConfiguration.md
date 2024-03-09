@@ -5,14 +5,16 @@
 - **Skip Name Change:** `true or false`
   - Will not change the player name if has the same name with differents case. 
 
-- **Checking:** `disabled, optional or required`
-  - Disabled: The check will not be used for the whitelist.
-  - Optional: The check will be used but not neccesary to join the game.
-  - Required: The check will be completly neccesary to join the game.
+- **Checking:** `DISABLED, OPTIONAL or REQUIRED`
+  - DISABLED: The check will not be used for the whitelist.
+  - OPTIONAL: The check will be used but not neccesary to join the game.
+  - REQUIRED: The check will be completly neccesary to join the game.
 
+- **Only op as permission:** `true or false`
+  - If the join checking will only count op player to permission join.
 
-- **Count op as bypass:** `true or false`
-  - If an a player with op should be considered as bypass.
+- **Permission minimum number:**
+  - Defines the minimun allowed permission number to join the server.
 
 - **Auto Register:** `true or false`
   - When a player joins the game will be automatically registered to the whitelist.
@@ -44,8 +46,15 @@
 - **Password:**
   - Password from the credentials to access the database.
 
-- **Close if failed:** `true or false`
-  - The server will be closed if the whitelist can't connect to the database.
+- **Action if fail:** `NONE, CLOSE, BLOCK or COMMAND`
+  - NONE: The plugin will not make nothing (probably will print errors)
+  - CLOSE: The server will be closed.
+  - BLOCK: Will block the players to join the server.
+  - COMMAND: Same as none but will execute an command (to test)
+
+- **Command if fail:**
+  - The command to be executed if the action is set to command.
+
 ## Messages
 > **All messages uses the [MiniMessages Format](https://docs.advntr.dev/minimessage/format.html), some messages can use internal placeholders, such as:**
 > - `<prefix>` The plugin prefix, if disable the prefix then will not show anything.
@@ -87,6 +96,8 @@ whitelist:
     name: OPTIONAL
     uuid: OPTIONAL
     perm: DISABLED
+  only-op-as-permission: false
+  permission-minimum-number: -1
   auto-register: false
   enforce-uuid-if-different-name: true
 storage:
@@ -100,7 +111,13 @@ storage:
   database: ''
   user: ''
   password: ''
-  close-if-failed: false
+  # Actions:
+  # NONE - does nothing
+  # CLOSE - closes the server
+  # BLOCK - blocks the players join
+  # COMMAND - executes a command
+  action-if-fail: NONE
+  command-if-fail: ""
 messages:
   prefix: "<bold><#17B90C>N<#7FD024>Whitelist</bold> <grey>>"
   use-prefix: true
@@ -111,5 +128,5 @@ messages:
   name-change-player: "<green>Successfully validated uuid, welcome back <name>!"
 version:
   notify-update: true
-  version: 2
+  version: 3
 ```
