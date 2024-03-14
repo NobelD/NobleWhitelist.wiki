@@ -15,7 +15,7 @@ Here you can learn how to create your bot for the plugin.
 
 ![](https://github.com/NobelD/NobleWhitelist/blob/master/.github/WIKI_IMAGES/bot2.png)
 
-5. Now go to `OAuth2` and then to `Url Generator`.
+5. Now go to `OAuth2` and then go down in the page to `OAuth2 URL Generator`.
 
 ![](https://github.com/NobelD/NobleWhitelist/blob/master/.github/WIKI_IMAGES/bot4.png)
 
