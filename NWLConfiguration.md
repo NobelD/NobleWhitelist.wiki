@@ -60,6 +60,7 @@
 > **All messages uses the [MiniMessages Format](https://docs.advntr.dev/minimessage/format.html), some messages can use internal placeholders, such as:**
 > - `<prefix>` The plugin prefix, if disable the prefix then will not show anything.
 > - `<player>` The player name.
+> - If the message is a empty string `""` then will not be showed or sended. (disables the message)
 
 - **Prefix:**
   - This will be used as the prefix of all messages of the plugin.
