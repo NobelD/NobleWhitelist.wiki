@@ -106,6 +106,7 @@ storage:
   # sqlite - Faster storage for easy management when expecting a lot of players.
   # yaml - Simple editable storage and easy to use.
   # json - Faster storage than yaml, a little confusing to read.
+  # toml - Faster as json and easier to read as yaml.
   storage-type: sqlite
   host: ''
   port: 3306
