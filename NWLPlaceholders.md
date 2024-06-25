@@ -1,7 +1,7 @@
 ## Placeholders
 > - This plugin has compatibility with **[PlaceholderAPI](https://github.com/PlaceholderAPI/PlaceholderAPI)**.
 > - Also has compatibility with **[MiniPlaceholders](https://github.com/MiniPlaceholders/MiniPlaceholders)**.
-> - For PlaceholderAPI: `%{placeaholder}%`
+> - For PlaceholderAPI: `%{placeholder}%`
 > - For MiniPlaceholders: `<{placeholder}>`
 
 
