@@ -6,26 +6,26 @@
 
 
 
-- `nwhistelist_whitelist_active`
+- `nwhitelist_whitelist_active`
   - **yes** if the whitelist is enabled, otherwise return **no**.
 
-- `nwhistelist_is_whitelisted`
+- `nwhitelist_is_whitelisted`
   - **yes** if the player can join by name or uuid, otherwise **no**.
 
-- `nwhistelist_bypass`
+- `nwhitelist_bypass`
   - **yes** if the player can bypass the whitelist, otherwise **no**.
 
-- `nwhistelist_optional_join`
+- `nwhitelist_optional_join`
   - **yes** if the player can join by their name or uuid, otherwise **no**.
 
-- `nwhistelist_can_pass`
+- `nwhitelist_can_pass`
   - The same as optional join, but applying their respective checking (disabled, optional or required)
 
-- `nwhistelist_has_discord`
+- `nwhitelist_has_discord`
   - **Yes** if the player has a discord user linked, otherwise **no**
 
-- `nwhistelist_discord_id`
+- `nwhitelist_discord_id`
   - Returns the user's discord id if is linked, else returns **none**
 
-- `nwhistelist_is_denied`
+- `nwhitelist_is_denied`
   - **Yes** if the player is whitelisted but can not join, otherwise **no**
