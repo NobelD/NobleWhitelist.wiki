@@ -134,6 +134,14 @@ storage:
   database: ''
   user: ''
   password: ''
+  # These are extra advanced options to manage the database.
+  # <!> Only enable and use if you know what are you doing, these settings may
+  #connection-timeout: 30
+  #max-lifetime: 30
+  #use-ssl: false
+  #allow-public-key-retrieval: false
+  #server-rsa-public-key-file: ""
+  #ssl-mode: required
   # Actions:
   # NONE - does nothing
   # CLOSE - closes the server
