@@ -56,6 +56,26 @@
 - **Command if fail:**
   - The command to be executed if the action is set to command.
 
+### Extra Storage Settings:
+> These options goes on the same level as storage.
+
+- **Connection Timeout:**
+  - A number in minutes to set the connection timeout of the database.
+
+- **Max Lifetime:**
+  - A number in minutes to set the max lifetime of the database.
+
+- **Use SSL:** ´true or false´
+  - If true enables the settings below, encrypts the connection, useful if the database is not in the same host
+
+- **Allow Public Key Retrieval:** `true or false`
+
+- **Server RSA Public Key File:**
+  - Path to the RSA public key if key retrieval is forbidden.
+
+- **SSL Mode:** `Required (unchecked SSL connection), VerifyCA (verify CA), VerifyFull (verify CA and matching hostname)`
+  - Verification requirements for the server.
+
 ## Messages
 > **All messages uses the [MiniMessages Format](https://docs.advntr.dev/minimessage/format.html), some messages can use internal placeholders, such as:**
 > - `<prefix>` The plugin prefix, if disable the prefix then will not show anything.
