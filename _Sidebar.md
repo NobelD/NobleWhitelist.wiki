@@ -1,3 +1,5 @@
+- [General FAQ](https://github.com/NobelD/NobleWhitelist/wiki/General-FAQ)
+
 # Whitelist Plugin:
 - [File Configuration](https://github.com/NobelD/NobleWhitelist/wiki/NWLConfiguration)
 
