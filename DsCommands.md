@@ -109,7 +109,7 @@ command:
   - Command for staff, toggles if the user can join or not to the server, keeping the entry.
 
 
-- **Admin Send** '/wladmin send <content> <button> <buttonType> <emoji> <channel> <message>'
+- **Admin Send** `/wladmin send <content> <button> <buttonType> <emoji> <channel> <message>`
   - Command for staff, experimental, uses the same entry as `/wladmin add`
   - Content: The content of the message.
   - Button: The button content.
