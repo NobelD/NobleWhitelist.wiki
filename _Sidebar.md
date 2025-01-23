@@ -12,6 +12,8 @@
 
 - [File Configuration](https://github.com/NobelD/NobleWhitelist/wiki/DsConfiguration)
 
+- [Commands and Explanations](https://github.com/NobelD/NobleWhitelist/wiki/DsCommands)
+
 - [Messages](https://github.com/NobelD/NobleWhitelist/wiki/DsMessages)
 
 # API:
