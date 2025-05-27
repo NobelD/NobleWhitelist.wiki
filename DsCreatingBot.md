@@ -38,6 +38,7 @@ Here you can learn how to create your bot for the plugin.
 - Activate the developer mode: (skip if already enabled)
   - Go to User settings -> Advanced and enable the developer mode.
 
+![](https://github.com/NobelD/NobleWhitelist/blob/master/.github/WIKI_IMAGES/id1.png)
 ![](https://github.com/NobelD/NobleWhitelist/blob/master/.github/WIKI_IMAGES/id2.png)
 
 1. To get the server id of the server, right click it and `Copy Guild ID`.
