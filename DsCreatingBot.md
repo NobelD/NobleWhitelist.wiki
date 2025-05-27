@@ -9,23 +9,27 @@ Here you can learn how to create your bot for the plugin.
 
 3. Copy the bot's token or generate a new one and save it for later.
 
-![](https://github.com/NobelD/NobleWhitelist/blob/master/.github/WIKI_IMAGES/bot3.png)
+![](https://github.com/NobelD/NobleWhitelist/blob/master/.github/WIKI_IMAGES/bot4.png)
 
 4. Enable the three `Privileged Gateway Intents`.
 
 ![](https://github.com/NobelD/NobleWhitelist/blob/master/.github/WIKI_IMAGES/bot2.png)
 
+5. You may also want to disable the `public bot` if it is enabled, so other users could not add the bot.
+
+![](https://github.com/NobelD/NobleWhitelist/blob/master/.github/WIKI_IMAGES/bot3.png)
+
 5. Now go to `OAuth2` and then go down in the page to `OAuth2 URL Generator`.
-
-![](https://github.com/NobelD/NobleWhitelist/blob/master/.github/WIKI_IMAGES/bot4.png)
-
-6. You need to choose the `applications.commands` and the `bot` options, it will open an extra table below.
 
 ![](https://github.com/NobelD/NobleWhitelist/blob/master/.github/WIKI_IMAGES/bot5.png)
 
-7. On the second table you need to choose the `Manage Roles`, `Read Messages`, `Send Messages`, `Add reactions` and `Use Slash Commands`.
+6. You need to choose the `applications.commands` and the `bot` options, it will open an extra table below.
 
 ![](https://github.com/NobelD/NobleWhitelist/blob/master/.github/WIKI_IMAGES/bot6.png)
+
+7. On the second table you need to choose the `Manage Roles`, `Read Messages`, `Send Messages`, `Add reactions` and `Use Slash Commands`.
+
+![](https://github.com/NobelD/NobleWhitelist/blob/master/.github/WIKI_IMAGES/bot7.png)
 
 8. Below the second table now you can copy or open the generated link to invite the bot to your server.
 
