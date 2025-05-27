@@ -32,6 +32,7 @@ Here you can learn how to create your bot for the plugin.
 ![](https://github.com/NobelD/NobleWhitelist/blob/master/.github/WIKI_IMAGES/bot7.png)
 
 8. Below the second table now you can copy or open the generated link to invite the bot to your server.
+- Your link should look like this: `https://discord.com/oauth2/authorize?client_id=<application-id>&permissions=277293829184&integration_type=0&scope=bot+applications.commands`
 
 ## Getting discord id's
 
