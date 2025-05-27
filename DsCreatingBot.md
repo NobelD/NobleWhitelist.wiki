@@ -19,19 +19,19 @@ Here you can learn how to create your bot for the plugin.
 
 ![](https://github.com/NobelD/NobleWhitelist/blob/master/.github/WIKI_IMAGES/bot3.png)
 
-5. Now go to `OAuth2` and then go down in the page to `OAuth2 URL Generator`.
+6. Now go to `OAuth2` and then go down in the page to `OAuth2 URL Generator`.
 
 ![](https://github.com/NobelD/NobleWhitelist/blob/master/.github/WIKI_IMAGES/bot5.png)
 
-6. You need to choose the `applications.commands` and the `bot` options, it will open an extra table below.
+7. You need to choose the `applications.commands` and the `bot` options, it will open an extra table below.
 
 ![](https://github.com/NobelD/NobleWhitelist/blob/master/.github/WIKI_IMAGES/bot6.png)
 
-7. On the second table you need to choose the `Manage Roles`, `Read Messages`, `Send Messages`, `Add reactions` and `Use Slash Commands`.
+8. On the second table you need to choose the `Manage Roles`, `Read Messages`, `Send Messages`, `Add reactions` and `Use Slash Commands`.
 
 ![](https://github.com/NobelD/NobleWhitelist/blob/master/.github/WIKI_IMAGES/bot7.png)
 
-8. Below the second table now you can copy or open the generated link to invite the bot to your server.
+9. Below the second table now you can copy or open the generated link to invite the bot to your server.
 - Your link should look like this: `https://discord.com/oauth2/authorize?client_id=<application-id>&permissions=277293829184&integration_type=0&scope=bot+applications.commands`
 
 ## Getting discord id's
