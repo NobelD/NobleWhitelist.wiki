@@ -1,36 +1,49 @@
 ## Whitelist
 - **Enabled:**  `true or false`
-  - If the whitelist is active or not.
+  - If the whitelist is enabled. (this changes with the command)
 
 - **Skip Name Change:** `true or false`
-  - Will not change the player name if has the same name with differents case. 
+  - This will prioritize uuid's over names, it will also disable some name checks and name updates, this may be ignored if skip-uuid-save is enabled.
 
 - **Checking:** `DISABLED, OPTIONAL or REQUIRED`
-  - DISABLED: The check will not be used for the whitelist.
-  - OPTIONAL: The check will be used but not neccesary to join the game.
-  - REQUIRED: The check will be completly neccesary to join the game.
+  - DISABLED: ignored when checking, all disabled will allow any player to join unless they have a disabled entry.
+  - OPTIONAL: treats all optional checking as a single check, if another optional is successfully all will be too.
+  - REQUIRED: if the checking is not met the player will not be able to join.
 
 - **Only op as permission:** `true or false`
-  - If the join checking will only count op player to permission join.
+  - Only op player counts for a permission check, skips the permission string.
+
+- **Use custom permission:** `true or false`
+  - Allows to use a custom permission, if enabled the permissions by levels is disabled.
+
+- **Custom permission:**
+  - The custom permission to check for the player.
 
 - **Permission minimum number:** `number`
-  - Defines the minimun allowed permission number to join the server.
-  - If set to -1 disables the number permission (noblewhitelist.bypass still works)
+  - Defines a permission level where players with the same or greater permission level can be counted for the permission check.
+  - This only apply to users with "noblewhitelist.bypass.<level>", players with noblewhitelist.bypass will bypass the level.
+  - Set to -1 to disable the permission levels.
 
 - **Auto Register:** `true or false`
-  - When a player joins the game will be automatically registered to the whitelist.
-  - If the whitelist is enabled and the player is not whitelisted then will not be auto registered.
-  - _Useful if you want to whitelist all players who joins and later activate the whitelist_
+  - Any player who joins will be added to the whitelist.
+  - In most scenarios this will only work if the whitelist is disabled. (useful to only save player who have joined)
 
-- **Enforce Name If Different Name:** `true or false`
-  - If a player joins with the name of another registered player but their uuid is differente then will block the join.
-  - Will be ignored if only the name or the uuid are registered.
-  - _If you have players with premium and offline profiles, make sure you have it well configurated._
+- **Enforce Name If Different Name:**
+  - THIS DOES NOTHING, IT WAS A WORKAROUND FOR AN UNWANTED ISSUE.
+  - BETTER USE "SKIP UUID SAVE" FOR NAME ONLY WHITELIST OR "SKIP NAME CHANGE" TO PRIORITIZE UUID'S.
+
+- **Skip uuid save:** `true or false`
+  - The whitelist will not auto save the uuid of the players. (saving is useful to track premium players, you may enable it for name only whitelist)
 
 ## Storage
 
 - **Storage type:**
-  - Determines the storage type to be used, is avilable yaml, json, sqlite and mysql.
+  - The storage type for the whitelist.
+  - MYSQL: Remote database, it can be used in multiple server, but it may have some latency.
+  - SQLITE: Local database, very fast and easy management when expecting a lot of players.
+  - YAML: Easy to read and edit.
+  - JSON: Fast storage, it may be a little confusing to read.
+  - TOML: Similar as json but more readable.
 
 - **Host:**
   - The url or ip where the database is hosted.
@@ -48,10 +61,10 @@
   - Password from the credentials to access the database.
 
 - **Action if fail:** `NONE, CLOSE, BLOCK or COMMAND`
-  - NONE: The plugin will not make nothing (probably will print errors)
+  - NONE: The plugin will not make nothing (probably it will also print errors)
   - CLOSE: The server will be closed.
   - BLOCK: Will block the players to join the server.
-  - COMMAND: Same as none but will execute an command (to test)
+  - COMMAND: Same as none but it will execute an command.
 
 - **Command if fail:**
   - The command to be executed if the action is set to command.
@@ -92,19 +105,17 @@
   - This message will be showed to the player who tries to join and is not whitelisted.
 
 - **Name Change Console:**
-  - This message will be logged in the console if an player with the same uuid as a registred player joins with other name.
-  - _Usually this happen when a player with premium profile joins._
+  - Console message if a player name is changed since their uuid is present (mostly for premium players)
 
 - **Name Change User:**
-  - This message will be sended to the player who has the same uuid as a registered player but with a differente name.
-  - _Usually this happen when a player with premium profile joins._
+  - Player message if their name is changed since their uuid is present (mostly for premium players)
 
 ## Version
 - **Notify Update:** `true or false`
-  - Disable it if you dont want to be informed when a new update is available.
+  - Disable it if you dont want to be notified when a new update is available.
 
 - **Version:**
-  - Used to manage internal data, don't modify.
+  - INTERNAL CONFIG VALUE, DO NOT MODIFY, THIS MAY FORCE CHANGES AND CREATE ERRORS.
 
 ## Default Config
 ```yaml
@@ -119,9 +130,13 @@ whitelist:
     uuid: OPTIONAL
     perm: DISABLED
   only-op-as-permission: false
+  use-custom-permission: false
+  custom-permission: "example.permission"
   permission-minimum-number: -1
   auto-register: false
   enforce-uuid-if-different-name: true
+skip:
+  skip-uuid-save: false
 storage:
   # mysql - Remote storage that can be used in multiple server.
   # sqlite - Faster storage for easy management when expecting a lot of players.
