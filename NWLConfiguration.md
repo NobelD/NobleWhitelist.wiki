@@ -35,6 +35,12 @@
 - **Skip uuid save:** `true or false`
   - The whitelist will not auto save the uuid of the players. (saving is useful to track premium players, you may enable it for name only whitelist)
 
+- **Vanilla whitelist modify type:**
+  - Available values:
+  - DISABLED: disables the vanilla whitelist command and ignores the vanilla whitelist
+  - IGNORE: ignores the vanilla whitelist
+  - NONE: does nothing
+
 ## Storage
 
 - **Storage type:**
