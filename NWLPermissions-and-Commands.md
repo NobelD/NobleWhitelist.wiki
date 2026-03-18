@@ -33,10 +33,10 @@
   - Allows you to reload some of the plugin data.
 
 - `noblewhitelist.bypass`
-  - Allows you to bypass the whitelist if is enabled and their respective check enabled, ignores minimum bypass.
+  - Allows players to join if the permission check is enabled, ignores level permission.
 
 - `noblewhitelist.bypass.<number>`
-  - Allows you to bypass the whitelist if is enabled, their respective check enabled and the minimum bypass number is same or less.
+  - Allows players to join if the permission check is enabled only if the configured permission level is the same or lower.
 
 
 ## Commands
@@ -121,3 +121,6 @@
 
 - `/nwl status`
   - Give you some data and info about the whitelist.
+
+- `/nwl debug <state>`
+  - Toggles the debug status to print extra data when processing a player.
