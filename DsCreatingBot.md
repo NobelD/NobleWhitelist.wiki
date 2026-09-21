@@ -55,4 +55,5 @@ Here you can learn how to create your bot for the plugin.
 - Fill the id's options with your own id's.
 
 - Now your players can register itself using the `/whitelist add <name>`.
+- Admins can use the command `/wladmin add <name>` to add players without limit.
 - Need more help, you can question or create and ticket on [my Discord server](https://discord.gg/CMbuPp7hpf).
