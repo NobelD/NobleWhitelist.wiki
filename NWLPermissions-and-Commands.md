@@ -101,7 +101,21 @@
   - Set the minimum bypass permission join number.
 
 - `/nwl list [page]`
-  - Sends you a list of 10 players acording the page.
+  - Sends you a list of 10 whuitelist entries acording to the page.
+
+- `/nwl list all [amount] [offset] [flags]`
+  - Sends you a list of the desired amount of entries and the offset is automatically calculated over the amount.
+  - Commands in server console requires to specify the amount and offset before using any flag, use `/nwl list all -1 1 <flags>` as a base if you want to return all the entries.
+  - **Available flags:**
+  - Flag --generator: Allows to specify the generator, `default`, `message` and `file`, default will act as message unless more than 100 entries are being requested, message sends a message with all the entries, file will create a file on the plugin's folder with the requested entries.
+  - Flag --split: Defines the separator to be used to split entries, `default`, `line` and `comma`, default acts as comma only if one type of data is requested, line will separate all entries by new lines, comma will separate all entries by commas.
+  - Flags --name, --uuid and --row: Defines the type of data requested for entries, no flag specified will return full entries, only one flag will return all the non empty entries with the same data, you can combine these freely (this does not alter the data order)
+  - **Examples:**
+  - `/nwl list all 10 4` acts the same as `/nwl list 4` (10 entries and page 4)
+  - `/nwl list all -1 1` acts the same as `/nwl list all`, this prints all the whitelist entries
+  - `/nwl list all --split comma --name` will return the name of all the entries, separated by a comma (just like how vanilla mc prints), this does not work in the server console (check below)
+  - `/nwl list all -1 1 --split comma --name` acts exactly the same as the one above but this works on the server console.
+  - `/nwl list all 50 1 --generator file --split line --name --uuid` will create a file of the name and uuid of the first 50 entries, all separated by a new line.
 
 - `/nwl clearlist`
   - Clears the whitelist, requires confirmation.
